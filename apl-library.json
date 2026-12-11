@@ -1,0 +1,20 @@
+{
+  "name": "sh_downloader",
+  "package": "sh-downloader",
+  "version": "1.0.0",
+  "title": "مكتبة sh_downloader للغة APL",
+  "description": "مكتبة sentinelhub_downloader للغة APL. كلمات عربية للغة APL تلف حزمة sentinelhub_downloader.",
+  "entry": "sh_downloader_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sh-downloader"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sh_downloader"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sh_downloader"
+}
